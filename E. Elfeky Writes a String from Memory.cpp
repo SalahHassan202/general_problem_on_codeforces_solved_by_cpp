@@ -1,4 +1,5 @@
 // E. Elfeky Writes a String from Memory
+
 #include <iostream>
 #include <string >
 #include <algorithm>
@@ -7,12 +8,10 @@ using namespace std;
 
 int main()
 {
-
-    long long t;      cin >> t ;     //  testCases;
+    long long t;            cin >> t ;     //  testCases;
     while(t--)
     {
-        string word , temp ;       
-        cin >> word ;
+        string word , temp ;              cin >> word ;
         int counter = 1 ;
         for(int i = 0 ; i < word.size() ; i++)
         {
@@ -30,14 +29,10 @@ int main()
                 }
                 temp+=word[i] ;
             }
-
         }
-       
         cout<< counter << endl;
         counter = 0 ;
-        
     }
-
 
     return 0;
 }
