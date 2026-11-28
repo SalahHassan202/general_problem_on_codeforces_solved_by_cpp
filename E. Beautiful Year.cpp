@@ -9,12 +9,11 @@ bool distinct(int y)
     string s = to_string(y) ;
     set<char> st(s.begin() , s.end()) ;
     return st.size() == s.size() ;
-    
 }
 
 void solve()
 {
-    int y ; cin>> y ;
+    int y ;             cin>> y ;
    while(true)
    {
         y++ ;
@@ -36,7 +35,6 @@ int main()
     {
         solve();
     }
-  
     
     return 0 ;
 }
