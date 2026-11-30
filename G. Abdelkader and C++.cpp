@@ -1,4 +1,5 @@
 // G. Abdelkader and C++
+
 #include <bits/stdc++.h>
 #define ll long long
 #define fast                     \
@@ -9,8 +10,7 @@ using namespace std;
 
 void solve()
 {
-    string s;
-    cin >> s;
+    string s;                cin >> s;
     ll c = 0;
     for (int i = 0; i < s.size();)
     {
