@@ -5,8 +5,7 @@
 using namespace std ;
 void solve()
 {
-    
-    ll n ; cin>> n ;
+    ll n ;                     cin>> n ;
     ll cnt = 0 ;
 
     // 100 
@@ -23,13 +22,8 @@ void solve()
     n%=5;
     // 1
     cnt+=n ;
-    
-
     cout << cnt << endl;
 }
-
-
-
 int main()
 {
     // fast code
@@ -42,6 +36,5 @@ int main()
         solve();
     }
   
-    
     return 0 ;
 }
