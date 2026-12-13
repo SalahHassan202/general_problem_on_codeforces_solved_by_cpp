@@ -10,8 +10,7 @@ using namespace std;
 
 void solve()
 {
-    ll n;
-    cin >> n;
+    ll n;           cin >> n;
     ll cnt = 0, num = 0;
     while (cnt < n)
     {
@@ -25,8 +24,7 @@ int main()
 {
     fast;
 
-    ll t = 1;
-    cin >> t;
+    ll t = 1;             cin >> t;
     while (t--)
     {
         solve();
