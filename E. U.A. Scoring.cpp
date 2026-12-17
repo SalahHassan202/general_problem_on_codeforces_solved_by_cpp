@@ -3,12 +3,10 @@
 #include<bits/stdc++.h>
 #define ll long long
 using namespace std ;
-
 void solve()
 {
-    ll n ; cin >> n ;
+    ll n ;                  cin >> n ;
     cout<<(n*(n+1)) << endl;
-   
 }
 int main()
 {
@@ -22,6 +20,5 @@ int main()
         solve();
     }
   
-    
     return 0 ;
 }
