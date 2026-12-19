@@ -3,11 +3,9 @@
 #include<bits/stdc++.h>
 #define ll long long
 using namespace std ;
-
-
 void solve()
 {
-    ll n , m ; cin >> n >> m ; 
+    ll n , m ;                  cin >> n >> m ; 
     ll k = 240 - m ;     // 4 * 60 = 240 min
     ll ans = 0 , cnt = 0 ;
     for(int i=1;i<=n ;i++)
@@ -19,7 +17,6 @@ void solve()
         else
         break ;
     }
-
     cout << ans << endl;
 }
 int main()
@@ -33,7 +30,6 @@ int main()
     {
         solve();
     }
-  
-    
+
     return 0 ;
 }
