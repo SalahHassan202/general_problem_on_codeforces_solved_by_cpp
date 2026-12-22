@@ -1,4 +1,5 @@
 // K. Lucky Birthday
+
 #include <bits/stdc++.h>
 #define ll long long
 #define fast                     \
@@ -6,11 +7,9 @@
     cin.tie(0);                  \
     cout.tie(0);
 using namespace std;
-
 void solve()
 {
-    ll n, m;
-    cin >> n >> m;
+    ll n, m;                    cin >> n >> m;
     ll sum = n + m;
     if ((sum % 400 == 0) || (sum % 4 == 0 && sum % 100 != 0))
         cout << "Yes";
