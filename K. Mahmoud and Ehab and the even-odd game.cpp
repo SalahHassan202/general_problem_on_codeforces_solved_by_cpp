@@ -5,12 +5,11 @@
 using namespace std ;
 void solve()
 {
-    
-    ll n ; cin >> n ;
+    ll n ;                  cin >> n ;
     if(n%2==0)//even
-    cout<<"Mahmoud";
+        cout<<"Mahmoud";
     else 
-    cout<<"Ehab";
+        cout<<"Ehab";
 }
 int main()
 {
@@ -23,7 +22,6 @@ int main()
     {
         solve();
     }
-  
     
     return 0 ;
 }
